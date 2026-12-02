@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-27",
+ "aggiornato": "2026-12-02",
  "bandi": [
   {
    "id": "inpa:a1ef3678d44249d996c9c01515d0e835",
@@ -112,6 +112,30 @@
    "fonte": "gazzetta_ufficiale",
    "profilo": "",
    "nuovo": false
+  },
+  {
+   "id": "inpa:7c2697f8ffff492db3d4834a14ef11a8",
+   "titolo": "CONCORSO PUBBLICO UNICO PER 10 FUNZIONARI TECNICI E 1 ASSISTENTE TECNICO INFORMATICO",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7c2697f8ffff492db3d4834a14ef11a8",
+   "ente": "Autorita' di Bacino Distrettuale dell'Appennino Centrale",
+   "sede": "Lazio, Roma",
+   "scadenza": "2026-12-30",
+   "pubblicazione": "2026-11-30",
+   "posti": 1,
+   "laurea": "triennale",
+   "punteggio": 6,
+   "motivi": [
+    "profilo informatico/ICT (+6)",
+    "laurea triennale (+2)",
+    "Roma/Lazio o nazionale (+1)",
+    "tempo indeterminato (+1)",
+    "area istruttori/operatori (diploma) (-6)",
+    "simile a bandi che ti sono piaciuti (+2)"
+   ],
+   "ai": null,
+   "fonte": "inpa",
+   "profilo": "Assistente tecnico informatico",
+   "nuovo": true
   }
  ],
  "modello_attivo": true,
