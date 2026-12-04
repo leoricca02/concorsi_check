@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02",
+ "aggiornato": "2026-12-04",
  "bandi": [
   {
    "id": "inpa:a1ef3678d44249d996c9c01515d0e835",
@@ -135,7 +135,7 @@
    "ai": null,
    "fonte": "inpa",
    "profilo": "Assistente tecnico informatico",
-   "nuovo": true
+   "nuovo": false
   }
  ],
  "modello_attivo": true,
