@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-08",
  "bandi": [
   {
    "id": "inpa:a1ef3678d44249d996c9c01515d0e835",
@@ -70,6 +70,29 @@
    "fonte": "inpa",
    "profilo": "Collaboratore Tecnico Professionale – settore ingegnere informatico",
    "nuovo": false
+  },
+  {
+   "id": "inpa:325027a4c7e14f9692c90c71ee2b8ca2",
+   "titolo": "Avviso 0797/2026 per la selezione di n. 1 risorsa (oltre 7 anni fino a 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “Hub delle competenze - Servizi specialistici” di cui alla Convenzione del 29/10/2026 stipulata tra e il Formez PA - RA 26005401RM - CUP C91C24000060001",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=325027a4c7e14f9692c90c71ee2b8ca2",
+   "ente": "Formez PA - Centro Servizi Assistenza Studi e Formazione per L'Ammodernamento Delle P.A. - Direzione Risorse Umane Organizzazione e Performance",
+   "sede": "Nazionale",
+   "scadenza": "2026-12-14",
+   "pubblicazione": "2026-12-07",
+   "posti": 1,
+   "laurea": "",
+   "punteggio": 10,
+   "motivi": [
+    "profilo informatico/ICT (+6)",
+    "cybersecurity (+5)",
+    "digitale/tecnico (+2)",
+    "Roma/Lazio o nazionale (+1)",
+    "simile a bandi che hai scartato (-4)"
+   ],
+   "ai": null,
+   "fonte": "inpa",
+   "profilo": "Esperto in ambito ICT e cybersecurity, con particolare riferimento alla sicurezza delle infrastrutture informatiche e alla gestione di reti e ambienti cloud con esperienza minima di 7 anni fino a 10 anni.",
+   "nuovo": true
   },
   {
    "id": "inpa:321aeec94ecd40b58088c73ac8acf1d8",
