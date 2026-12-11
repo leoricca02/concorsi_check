@@ -1,53 +1,6 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-11",
  "bandi": [
-  {
-   "id": "inpa:a1ef3678d44249d996c9c01515d0e835",
-   "titolo": "N. 2 esperti in cyber security – funzionario tecnico",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a1ef3678d44249d996c9c01515d0e835",
-   "ente": "Agenzia Nazionale per i Servizi Sanitari Regionali - AGENAS",
-   "sede": "Lazio, Roma",
-   "scadenza": "2026-12-10",
-   "pubblicazione": "2026-11-10",
-   "posti": 2,
-   "laurea": "triennale",
-   "punteggio": 11,
-   "motivi": [
-    "cybersecurity (+5)",
-    "digitale/tecnico (+2)",
-    "laurea magistrale (+3)",
-    "laurea triennale (+2)",
-    "Roma/Lazio o nazionale (+1)",
-    "simile a bandi che hai scartato (-2)"
-   ],
-   "ai": null,
-   "fonte": "inpa",
-   "profilo": "Esperto in cyber security – funzionario tecnico",
-   "nuovo": false
-  },
-  {
-   "id": "inpa:24a83e237e92476e93037f8f47b05cc5",
-   "titolo": "N. 1 esperto in cyber security – funzionario giuridico",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=24a83e237e92476e93037f8f47b05cc5",
-   "ente": "Agenzia Nazionale per i Servizi Sanitari Regionali - AGENAS",
-   "sede": "Lazio, Roma",
-   "scadenza": "2026-12-10",
-   "pubblicazione": "2026-11-10",
-   "posti": 1,
-   "laurea": "triennale",
-   "punteggio": 7,
-   "motivi": [
-    "cybersecurity (+5)",
-    "digitale/tecnico (+2)",
-    "laurea triennale (+2)",
-    "Roma/Lazio o nazionale (+1)",
-    "simile a bandi che hai scartato (-3)"
-   ],
-   "ai": null,
-   "fonte": "inpa",
-   "profilo": "Esperto in cyber security – funzionario giuridico",
-   "nuovo": false
-  },
   {
    "id": "inpa:956f726d3f8548ed87b0df924f62f561",
    "titolo": "Collaboratore Tecnico Professionale – settore ingegnere informatico",
@@ -92,7 +45,7 @@
    "ai": null,
    "fonte": "inpa",
    "profilo": "Esperto in ambito ICT e cybersecurity, con particolare riferimento alla sicurezza delle infrastrutture informatiche e alla gestione di reti e ambienti cloud con esperienza minima di 7 anni fino a 10 anni.",
-   "nuovo": true
+   "nuovo": false
   },
   {
    "id": "inpa:321aeec94ecd40b58088c73ac8acf1d8",
