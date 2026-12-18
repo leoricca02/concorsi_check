@@ -1,27 +1,6 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-18",
  "bandi": [
-  {
-   "id": "inpa:321aeec94ecd40b58088c73ac8acf1d8",
-   "titolo": "Concorso pubblico, per titoli ed esami, per 300 allievi vice ispettori della Polizia di Stato in possesso di specifiche competenze in ambito informatico",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=321aeec94ecd40b58088c73ac8acf1d8",
-   "ente": "Ministero dell'Interno - Direzione centrale per gli affari generali e le politiche del personale della Polizia di Stato - Servizio Concorsi",
-   "sede": "Nazionale",
-   "scadenza": "2026-12-17",
-   "pubblicazione": "2026-11-17",
-   "posti": 300,
-   "laurea": "",
-   "punteggio": 8,
-   "motivi": [
-    "profilo informatico/ICT (+6)",
-    "Roma/Lazio o nazionale (+1)",
-    "simile a bandi che ti sono piaciuti (+1)"
-   ],
-   "ai": null,
-   "fonte": "inpa",
-   "profilo": "vice ispettore della polizia di stato con competenze informatiche",
-   "nuovo": false
-  },
   {
    "id": "gu:26E06355",
    "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di un posto di ricercatore sanitario, area della ricerca sanitaria biomedica e bioinformatica, a tempo determinato della durata di cinque anni con possibilita' di un solo rinnovo per la durata massima di ulteriori cinque anni, per la direzione scientifica.",
