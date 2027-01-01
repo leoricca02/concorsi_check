@@ -1,29 +1,49 @@
 {
- "aggiornato": "2026-12-29",
+ "aggiornato": "2027-01-01",
  "bandi": [
   {
-   "id": "inpa:7c2697f8ffff492db3d4834a14ef11a8",
-   "titolo": "CONCORSO PUBBLICO UNICO PER 10 FUNZIONARI TECNICI E 1 ASSISTENTE TECNICO INFORMATICO",
-   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7c2697f8ffff492db3d4834a14ef11a8",
-   "ente": "Autorita' di Bacino Distrettuale dell'Appennino Centrale",
+   "id": "inpa:a2b33fdbad9e4f83a57c2237cd1e8926",
+   "titolo": "Concorso pubblico, per esami, per l’assunzione a tempo pieno e indeterminato di n. 10 unità di personale non dirigenziale nel ruolo del Ministero della salute appartenenti all’area dei funzionari, famiglia professionale tecnica, da inquadrare con il profilo di funzionario informatico- esperto in sistemi informativi sanitari - cod. 831",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a2b33fdbad9e4f83a57c2237cd1e8926",
+   "ente": "Ministero della Salute - Direzione Generale del personale, dell'organizzazione e del bilancio DGPOB",
    "sede": "Lazio, Roma",
-   "scadenza": "2026-12-30",
-   "pubblicazione": "2026-11-30",
-   "posti": 1,
+   "scadenza": "2027-01-29",
+   "pubblicazione": "2026-12-30",
+   "posti": 10,
    "laurea": "triennale",
-   "punteggio": 6,
+   "punteggio": 8,
    "motivi": [
     "profilo informatico/ICT (+6)",
     "laurea triennale (+2)",
     "Roma/Lazio o nazionale (+1)",
     "tempo indeterminato (+1)",
-    "area istruttori/operatori (diploma) (-6)",
-    "simile a bandi che ti sono piaciuti (+2)"
+    "simile a bandi che hai scartato (-2)"
    ],
    "ai": null,
    "fonte": "inpa",
-   "profilo": "Assistente tecnico informatico",
-   "nuovo": false
+   "profilo": "funzionario informatico - esperto in sistemi informativi sanitari",
+   "nuovo": true
+  },
+  {
+   "id": "pagina:camera_deputati:c826c57cdb79a51b",
+   "titolo": "29-12-2026 Concorso per Tecnico della Camera dei deputati con... Sono aperti i termini per la presentazione delle domande di partecipazione al pubblico concorso, per esami, a 30 posti di Tecnico della Camera dei deputati con specializzazione informatica. Il relativo...",
+   "url": "https://concorsi.camera.it/contenuti/m/981/",
+   "ente": "Camera dei deputati",
+   "sede": "Roma",
+   "scadenza": "",
+   "pubblicazione": "",
+   "posti": 30,
+   "laurea": "",
+   "punteggio": 9,
+   "motivi": [
+    "profilo informatico/ICT (+6)",
+    "Roma/Lazio o nazionale (+1)",
+    "simile a bandi che ti sono piaciuti (+2)"
+   ],
+   "ai": null,
+   "fonte": "camera_deputati",
+   "profilo": "",
+   "nuovo": true
   }
  ],
  "modello_attivo": true,
